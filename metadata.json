@@ -1,0 +1,6 @@
+{
+  "name": "Keamanan dan Privasi Digital",
+  "description": "Bahan ajar interaktif literasi digital tentang keamanan dan privasi data pribadi untuk mahasiswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
